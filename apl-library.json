@@ -1,0 +1,20 @@
+{
+  "name": "tika",
+  "package": "tika",
+  "version": "1.0.0",
+  "title": "مكتبة tika — مكتبة tika للغة APL للغة APL",
+  "description": "مكتبة tika للغة APL. كلمات عربية للغة APL تلف حزمة tika.",
+  "entry": "tika_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tika"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tika"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tika"
+}
